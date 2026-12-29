@@ -1,0 +1,46 @@
+/player Alex spawn
+/ga
+/difficulty peaceful
+/effect give Alex resistance infinite 255
+/player Alex spawn
+/effect give Alex resistance infinite 255
+/kill @a
+/player Alex spawn
+/effect give Alex resistance infinite 255
+/kill Alex
+/player Alex spawn
+/player Alex use continuous
+/kill Alex
+/player Alex spawn
+/gamerule pvp true
+/gamemode survival Alex
+/effect give Alex resistance infinite 255
+/effect give Alex regeneration infinite 5 true
+/player Alex jump continuous
+/player Alex attack continuous
+/player Alex jump stop
+/player Alex jump
+/player Alex attack continuous
+/player Alex use continuous
+/player Alex move forward
+/player Alex move
+/hitreg to configure
+/hitreg
+/particle minecraft:crit ~ ~1.5 ~ 0.3 0.3 0.3 0.1 50
+/player Alex spawn
+/gamerule pvp true
+/gamemode survival Alex
+/particle minecraft:crit ~ ~1.5 ~ 0.3 0.3 0.3 0.1 50
+/effect give Alex resistance infinite 255
+/effect give Alex regeneration infinite 5 true
+/fillbiome ~-30 ~-10 ~-30 ~30 ~10 ~30 minecraft:jungle
+/hitreg
+/veinminer
+/veinminer settings
+/veinminer groups list
+/veinminer settings mustSneak true
+/veinminer settings
+/veinminer groups create Logs
+/veinminer groups edit Logs add-block #minecraft:logs
+/veinminer settings decreaseDurability false
+/seed
